@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SiteStock QR</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f1620">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="SiteStock QR">
+  <link rel="apple-touch-icon" href="icons/app-icon-180.png">
+</head>
+<body>
+  <h1>SiteStock QR</h1>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./service-worker.js').catch(console.error);
+    });
+  }
+  </script>
+</body>
+</html>
